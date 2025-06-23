@@ -2,7 +2,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Backend-Django-%23092E20?style=flat&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/Frontend-React-%2361DAFB?style=flat&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Database-PostgreSQL-%23336791?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Database-SQLite-%23003B57?style=flat&logo=sqlite&logoColor=white" />
 </p>
 
 <p align="center">
@@ -27,17 +27,8 @@
 
 | Frontend | Backend | Database | Other |
 |----------|---------|----------|-------|
-| React + Tailwind CSS | Django Rest Framework | PostgreSQL | JWT, Pillow, Chart.js |
+| React + Tailwind CSS | Django Rest Framework | SQLite | JWT, Pillow, Chart.js |
 
----
-
-## 📸 Screenshots
-
-> Replace these with real screenshots (you can upload them in your repo)
-
-| Dashboard | Practice Page |
-|----------|----------------|
-| ![dashboard](./screenshots/dashboard.png) | ![practice](./screenshots/practice.png) |
 
 ---
 
